@@ -1,4 +1,4 @@
-/* Lab 19-20: Grades using if-else ladder + switch-case for remarks */
+//Grades using if-else ladder + switch-case for remarks 
 #include <stdio.h>
 
 int main(void)

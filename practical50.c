@@ -1,6 +1,6 @@
 //Variables of different types, constants, naming conventions
 #include <stdio.h>
-#define MAX_MARKS 100            /* symbolic constant */
+#define MAX_MARKS 100         
 
 int globalVar = 50;          
 

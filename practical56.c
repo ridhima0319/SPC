@@ -1,4 +1,4 @@
-/* Lab 21-22: Sum of first n natural numbers using while loop */
+// Sum of first n natural numbers using while loop 
 #include <stdio.h>
 
 int main(void)

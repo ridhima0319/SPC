@@ -1,4 +1,4 @@
-/* Lab 15-16: Ternary operator (max of three) and type casting */
+//Ternary operator (max of three) and type casting
 #include <stdio.h>
 
 int main(void)

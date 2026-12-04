@@ -1,9 +1,9 @@
-/* Lab 17-18: Evaluate equations
-   (i)   V = u + a*t
-   (ii)  S = u*t + (1/2)*a*t^2
-   (iii) T = 2*a + sqrt(b) + 9*c     (as written in the handout)
-   (iv)  H = sqrt(b^2 + p^2)
-   Compile with:  gcc file.c -o out -lm   */
+//Evaluate equations
+  // (i)   V = u + a*t
+  // (ii)  S = u*t + (1/2)*a*t^2
+ //  (iii) T = 2*a + sqrt(b) + 9*c     (as written in the handout)
+  // (iv)  H = sqrt(b^2 + p^2)
+  // Compile with:  gcc file.c -o out -lm 
 #include <stdio.h>
 #include <math.h>
 

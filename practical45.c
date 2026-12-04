@@ -1,9 +1,8 @@
-/* Lab 59-60: Menu-driven program using string functions strlen, strcat, strcpy, strcmp, strrev */
+//Menu-driven program using string functions strlen, strcat, strcpy, strcmp, strrev 
 #include <stdio.h>
 #include <string.h>
 
-void reverse(char s[])                 /* strrev() is not standard C, so we write our own */
-{
+void reverse(char s[])                
     int i = 0, j = (int)strlen(s) - 1;
     while (i < j) { char t = s[i]; s[i] = s[j]; s[j] = t; i++; j--; }
 }

@@ -1,4 +1,4 @@
-/* Lab 13-14: Arithmetic, relational, logical, assignment, increment/decrement, bitwise */
+//Arithmetic, relational, logical, assignment, increment/decrement, bitwise
 #include <stdio.h>
 
 int main(void)

@@ -1,8 +1,8 @@
-/* Lab 9-10: Variables of different types, constants, naming conventions, scope */
+//Variables of different types, constants, naming conventions
 #include <stdio.h>
 #define MAX_MARKS 100            /* symbolic constant */
 
-int globalVar = 50;              /* global scope */
+int globalVar = 50;          
 
 int main(void)
 {
@@ -10,10 +10,9 @@ int main(void)
     float height = 5.9f;
     double pi = 3.14159265359;
     char grade = 'A';
-    const int DAYS = 7;          /* const keyword */
-    int student_count = 60;      /* snake_case naming convention */
-    int studentRollNo = 101;     /* camelCase naming convention */
-
+    const int DAYS = 7;         
+    int student_count = 60;      
+    int studentRollNo = 101;     
     printf("int      age    = %d\n", age);
     printf("float    height = %.1f\n", height);
     printf("double   pi     = %.10f\n", pi);
@@ -25,7 +24,7 @@ int main(void)
     printf("\nScope demo:\n");
     printf("globalVar = %d\n", globalVar);
     {
-        int age = 99;            /* inner block variable hides outer 'age' */
+        int age = 99;           
         printf("Inner age = %d\n", age);
     }
     printf("Outer age = %d\n", age);

@@ -1,4 +1,4 @@
-/* Lab 7-8: Take name, age and marks in three subjects; print in formatted way */
+//Take name, age and marks in three subjects; print in formatted way 
 #include <stdio.h>
 
 int main(void)

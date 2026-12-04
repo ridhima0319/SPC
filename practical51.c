@@ -1,4 +1,4 @@
-/* Lab 11-12: Data types and modifiers, sizeof(), sample arithmetic */
+//Data types and modifiers, sizeof(), sample arithmetic 
 #include <stdio.h>
 #include <limits.h>
 #include <float.h>
